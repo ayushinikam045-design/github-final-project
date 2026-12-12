@@ -1,3 +1,5 @@
+github-final-project
+
 # Simple Interest Calculator
 
 A simple Bash script to calculate Simple Interest based on user input.
